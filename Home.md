@@ -1,1 +1,1 @@
-Welcome to the backend wiki!
+Welcome to the reading-log wiki!
